@@ -52,10 +52,10 @@ body {
 }
 
 .profile-img {
-  width: 280px; /* Adjust size as needed */
+  width: 280px;
   height: 280px;
-  border-radius: 50%; /* Makes it a perfect circle */
-  object-fit: cover; /* Ensures it fills the shape without distortion */
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .card-body {
@@ -134,7 +134,7 @@ header h2 {
   margin: 0;
   letter-spacing: 5px;
   font-style: italic;
-  color: #e1f2ff;
+  color: #f9fadd;
   text-transform: uppercase;
 }
 
@@ -263,6 +263,11 @@ footer a {
 
   section {
     padding: 30px;
+  }
+
+  .img-responsive {
+    width: 300px;
+    height: 300px;
   }
 
   .profile-img {
