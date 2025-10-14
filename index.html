@@ -17,6 +17,294 @@
     />
     <link rel="stylesheet" href="src/styles.css" />
     <title>Favourite subject</title>
+    <style>
+      body {
+        font-family: "ubuntu", sans-serif;
+        background: #e1f2ff;
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .text-center {
+        text-align: center;
+      }
+
+      .grid {
+        display: grid;
+        grid-gap: 64px;
+      }
+
+      .img-responsive {
+        width: 100%;
+        display: block;
+        border-radius: 20px;
+      }
+
+      .explanation {
+        margin-top: 70px;
+      }
+
+      .grid-2-colums {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .grid-3-columns {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+
+      .card {
+        margin: 30px 0;
+        border-radius: 15px;
+      }
+
+      .card-header.grid {
+        grid-gap: 0;
+      }
+
+      .card-header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+      }
+
+      .profile-img {
+        width: 280px;
+        height: 280px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .card-body {
+        padding: 30px;
+      }
+
+      .card-footer {
+        padding: 0 30px 30px;
+      }
+
+      .btn {
+        display: block;
+        color: white;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 21px;
+        text-align: center;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        padding: 16px;
+        background-color: #1a0089;
+        transition: 100ms ease-in-out;
+      }
+
+      .btn:hover {
+        background: #ff5333;
+      }
+
+      section {
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 70px 100px;
+      }
+
+      section.secondary {
+        background: #e1f2ff;
+      }
+
+      h2 {
+        font-weight: 700;
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 0;
+        letter-spacing: 5px;
+        color: #15055e;
+        font-style: italic;
+        text-transform: uppercase;
+      }
+
+      header {
+        background-image: linear-gradient(
+            rgba(81, 81, 81, 0.4),
+            rgba(74, 74, 74, 0.6)
+          ),
+          url("https://s3.amazonaws.com/shecodesio-production/uploads/files/000/174/485/original/starry_night_full.jpg?1759585878");
+        background-repeat: no-repeat;
+        background-size: cover;
+        text-align: center;
+        padding: 150px 0;
+      }
+
+      header h1 {
+        font-weight: 700;
+        font-family: "Rubik Doodle Shadow", system-ui;
+        font-size: 200px;
+        line-height: 1;
+        margin: 10px 20px;
+        color: #ffffff;
+        text-shadow: 1px 1px 3px #000000;
+      }
+
+      header h2 {
+        font-weight: 700;
+        font-size: px;
+        line-height: 1.5;
+        margin: 0;
+        letter-spacing: 5px;
+        font-style: italic;
+        color: #ffffff;
+        text-transform: uppercase;
+      }
+
+      header h3 {
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 1.5;
+        letter-spacing: 5px;
+        margin: 0;
+      }
+
+      header a {
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 1.5;
+        text-align: center;
+        color: #ffffff;
+        padding: 16px 32px;
+        margin-top: 5px;
+        display: inline-block;
+        letter-spacing: 3px;
+        text-decoration: none;
+        text-transform: uppercase;
+        background: #1a0089;
+        transition: 100ms ease-in-out;
+      }
+
+      header a:hover {
+        background: #ff5333;
+      }
+
+      a {
+        border-radius: 5px;
+        text-decoration: none;
+      }
+
+      main {
+        background-color: white;
+      }
+
+      main h3 {
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 1.5;
+        color: #ff5333;
+        margin: 0;
+      }
+
+      main h4 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 1;
+        color: #272044;
+        margin: 0;
+      }
+
+      main h5 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 1;
+        color: #272044;
+        margin: 0;
+      }
+
+      main p {
+        font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 1.5;
+        color: #272044;
+        opacity: 0.7;
+      }
+
+      footer {
+        color: #f9fadd;
+        background-color: #1a0089;
+      }
+
+      footer h3 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 20px;
+      }
+
+      footer p {
+        font-weight: 400;
+        font-size: 16px;
+        opacity: 0.7;
+        line-height: 24px;
+      }
+
+      footer a {
+        color: white;
+        opacity: 0.7;
+      }
+
+      @media (max-width: 960px) {
+        header {
+          padding: 60px 0;
+        }
+
+        header h1 {
+          font-size: 48px;
+        }
+
+        header h2 {
+          font-size: 28px;
+        }
+
+        header h3 {
+          font-size: 12px;
+        }
+
+        main h3 {
+          font-size: 32px;
+        }
+
+        main h2 {
+          font-size: 14px;
+        }
+
+        .grid {
+          grid-template-columns: 1fr;
+          grid-gap: 32px;
+        }
+
+        section {
+          padding: 30px;
+        }
+
+        .img-responsive {
+          width: 300px;
+          height: 300px;
+        }
+
+        .profile-img {
+          width: 250px;
+          height: 250px;
+        }
+
+        .card {
+          margin: 0;
+          border-radius: 15px;
+        }
+
+        .embed {
+          aspect-ratio: 16/9;
+        }
+      }
+    </style>
   </head>
   <body>
     <div class="contaniner">
