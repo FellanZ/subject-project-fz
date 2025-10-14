@@ -68,7 +68,7 @@ body {
 
 .btn {
   display: block;
-  color: #f9fadd;
+  color: white;
   font-weight: 700;
   font-size: 14px;
   line-height: 21px;
@@ -134,7 +134,7 @@ header h2 {
   margin: 0;
   letter-spacing: 5px;
   font-style: italic;
-  color: #f9fadd;
+  color: #ffffff;
   text-transform: uppercase;
 }
 
@@ -151,7 +151,7 @@ header a {
   font-size: 14px;
   line-height: 1.5;
   text-align: center;
-  color: #f9fadd;
+  color: #ffffff;
   padding: 16px 32px;
   margin-top: 5px;
   display: inline-block;
