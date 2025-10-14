@@ -39,8 +39,11 @@
 
       .img-responsive {
         width: 100%;
+        max-width: 500px;
+        height: auto;
         display: block;
         border-radius: 20px;
+        margin: 0 auto;
       }
 
       .explanation {
@@ -276,9 +279,16 @@
           font-size: 14px;
         }
 
-        .grid {
+        .grid-2-colums {
           grid-template-columns: 1fr;
-          grid-gap: 32px;
+        }
+
+        .grid-3-columns {
+          grid-template-columns: 1fr;
+        }
+
+        .grid {
+          grid-gap: 20px;
         }
 
         section {
@@ -286,13 +296,14 @@
         }
 
         .img-responsive {
-          width: 300px;
-          height: 300px;
+          width: 100%;
+          max-width: 400px;
+          height: auto;
         }
 
         .profile-img {
-          width: 250px;
-          height: 250px;
+          width: 300px;
+          height: 300px;
         }
 
         .card {
